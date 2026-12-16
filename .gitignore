@@ -1,0 +1,29 @@
+
+# Gradle
+.gradle/
+**/build/
+.kotlin/
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Configuration locale
+local.properties
+
+# macOS
+.DS_Store
+
+# Fichiers de compilation
+*.apk
+*.aab
+
+# Cles et fichiers sensibles
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env
